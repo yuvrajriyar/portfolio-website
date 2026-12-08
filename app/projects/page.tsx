@@ -60,7 +60,7 @@ const projects = [
 
 export default function ProjectsPage() {
   return (
-    <main className="subpage">
+    <main className="subpage portfolio-gallery">
       <header className="subpage-header section-shell">
         <Link className="classic-mark" href="/" aria-label="Return home"><span>Y</span><span>R</span></Link>
         <nav><Link href="/">Home</Link><Link href="/projects">Projects</Link><Link href="/references">References</Link></nav>
@@ -68,15 +68,15 @@ export default function ProjectsPage() {
       </header>
       <section className="subpage-intro section-shell">
         <p className="section-index">Portfolio</p>
-        <h1>A closer look at what I&apos;ve built.</h1>
+        <h1>Project portfolio.</h1>
         <p>Start with EstateFlow to explore a local housing market, or ProTech to see how our team turned athlete testing records into comparisons coaches could use.</p>
       </section>
       <section className="project-gallery section-shell">
         {projects.map((project, index) => (
-          <article className="gallery-card" key={project.title}>
+          <article className={index === 0 ? "gallery-card gallery-featured" : "gallery-card"} key={project.title}>
             {project.visual}
             <div className="gallery-card-copy">
-              <div className="gallery-card-meta"><span>0{index + 1}</span><p>{project.eyebrow}</p></div>
+              <div className="gallery-card-meta"><p>{project.eyebrow}</p></div>
               <h2>{project.title}</h2>
               <p>{project.description}</p>
               <div className="tag-list">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>

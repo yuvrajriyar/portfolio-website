@@ -1,6 +1,5 @@
 import Link from "next/link";
 import ContactForm from "./contact-form";
-import IntroLoader from "./intro-loader";
 import { DispatchVisual, EstateFlowVisual, HousingRegressionVisual, NBAVisual, PrismVisual, ProTechVisual } from "./project-visuals";
 
 const skills = [
@@ -37,36 +36,30 @@ function ArrowUpRight() {
 
 export default function Home() {
   return (
-    <main>
-      <IntroLoader />
+    <main className="portfolio-home">
       <header className="site-header">
         <a className="classic-mark" href="#top" aria-label="Return to the top"><span>Y</span><span>R</span></a>
         <nav aria-label="Primary navigation">
           <Link href="/projects">Projects</Link>
-          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
           <a href="#about">About</a>
-          <Link href="/references">References</Link>
         </nav>
-        <a className="header-contact" href="mailto:ysriyar30@gmail.com">Contact <ArrowUpRight /></a>
+        <a className="header-contact" href="#contact">Contact <ArrowUpRight /></a>
       </header>
 
       <section id="top" className="hero section-shell">
         <div className="hero-copy">
           <div className="availability"><span className="pulse" />California · Open to opportunities</div>
-          <p className="kicker">Introduction</p>
           <h1>I&apos;m Yuvraj Riyar.</h1>
-          <p className="hero-summary">I studied Statistics (Applied) at UC Davis and minored in Managerial Economics. I’m at my best when I can sit down with someone, understand the decision they’re trying to make, and build something that helps. At a trucking company, that meant looking beyond what a route paid to see what was left after fuel and other costs.</p>
-          <p className="hero-summary">That’s the part of consulting I enjoy: working out what someone needs, then building it with them. Sometimes it’s a dashboard; sometimes it’s a data pipeline or a tool that saves someone a manual check every morning. I use AI to try ideas and write code faster, and I check the results against the original records before anyone relies on them.</p>
-          <div className="hero-details" aria-label="Professional background">
-            <div><span>Education</span><strong>UC Davis · Statistics (Applied)</strong></div>
-            <div><span>Focus</span><strong>Data, business &amp; operations</strong></div>
-            <div><span>Approach</span><strong>Curious, thorough &amp; practical</strong></div>
-          </div>
+          <p className="hero-summary">I studied Statistics (Applied) at UC Davis and minored in Managerial Economics. I like sitting down with people, figuring out what decision they need to make, and building something that helps. At a trucking company, that meant finding which routes were profitable after fuel and other costs.</p>
+          <p className="hero-summary">That’s what draws me to consulting. I build dashboards, data pipelines, and tools that take manual work off someone’s plate. I use AI to try ideas and write code faster, then check the results against the original records.</p>
           <div className="hero-actions">
             <Link className="primary-button" href="/projects">See my projects</Link>
-            <a className="secondary-button" href="/Yuvraj-Riyar-Resume.pdf" target="_blank" rel="noreferrer">View résumé <span>↗</span></a>
-            <a className="linkedin-button" href="https://www.linkedin.com/in/yuvrajriyar" target="_blank" rel="noreferrer"><span>in</span> LinkedIn</a>
-            <a className="github-button" href="https://github.com/yuvrajriyar" target="_blank" rel="noreferrer"><span>GH</span> GitHub</a>
+            <a className="secondary-button" href="/Yuvraj-Riyar-Resume.pdf" target="_blank" rel="noreferrer">View résumé <ArrowUpRight /></a>
+          </div>
+          <div className="hero-socials" aria-label="Social profiles">
+            <a className="linkedin-button" href="https://www.linkedin.com/in/yuvrajriyar" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight /></a>
+            <a className="github-button" href="https://github.com/yuvrajriyar" target="_blank" rel="noreferrer">GitHub <ArrowUpRight /></a>
           </div>
         </div>
 
@@ -75,18 +68,16 @@ export default function Home() {
         </aside>
       </section>
 
-      <div className="signal-strip" aria-label="Personal qualities"><span>Observant</span><span>Self-starting</span><span>Impact-driven</span><span>People-oriented</span></div>
-
       <section id="work" className="section-shell section-block home-projects">
         <div className="section-heading">
           <p className="section-index">01 / Portfolio</p>
-          <h2>Projects shaped by real questions.</h2>
+          <h2>Selected projects.</h2>
           <p>Explore the dashboards, code, and decisions behind each project.</p>
         </div>
         <div className="featured-project-grid">
           <article className="featured-project-card estateflow-card">
             <EstateFlowVisual />
-            <div className="featured-project-copy"><p className="project-eyebrow">Featured · Housing analytics</p><h3>EstateFlow</h3><p>I matched 462,410 monthly home-value and rent records across 8,424 ZIP codes. The dashboard lets you compare a local market with its metro, state, and national trends.</p><Link href="/projects/estateflow">View case study <ArrowUpRight /></Link></div>
+            <div className="featured-project-copy"><p className="project-eyebrow">Featured · Housing analytics</p><h3>EstateFlow</h3><p>I matched 462,410 monthly home-value and rent records across 8,424 ZIP codes. The dashboard lets you compare a local market with its metro, state, and national trends.</p><div className="hero-project-links"><Link href="/projects/estateflow">View case study <ArrowUpRight /></Link><Link href="/projects/estateflow/dashboard">Open dashboard <ArrowUpRight /></Link></div></div>
           </article>
           <article className="featured-project-card">
             <ProTechVisual />
@@ -167,11 +158,11 @@ export default function Home() {
           </div>
           <div className="about-gallery" aria-label="Life outside work and school">
             <figure className="about-gallery-card about-gallery-wide">
-              <img src="/asa-soccer-team.jpeg" alt="Yuvraj with the Aggie Sports Analytics soccer team after a match" />
+              <img src="/asa-soccer-team.jpeg" loading="lazy" decoding="async" alt="Yuvraj with the Aggie Sports Analytics soccer team after a match" />
               <figcaption><span>Team</span><strong>ASA soccer, outside the analytics room</strong></figcaption>
             </figure>
             <figure className="about-gallery-card">
-              <img src="/neapolitan-pizza.jpeg" alt="A Neapolitan pizza made by Yuvraj at home" />
+              <img src="/neapolitan-pizza.jpeg" loading="lazy" decoding="async" alt="A Neapolitan pizza made by Yuvraj at home" />
               <figcaption><span>Craft</span><strong>Neapolitan pizza, made at home</strong></figcaption>
               <Link href="/a-little-flour" className="pizza-secret-link" aria-label="Follow my pizza-making journey" prefetch={false} />
             </figure>
