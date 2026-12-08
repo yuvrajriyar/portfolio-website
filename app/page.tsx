@@ -55,7 +55,8 @@ export default function Home() {
           <div className="availability"><span className="pulse" />California · Open to opportunities</div>
           <p className="kicker">Introduction</p>
           <h1>I&apos;m Yuvraj Riyar.</h1>
-          <p className="hero-summary">UC Davis graduate with a B.S. in Statistics (Applied) and a minor in Managerial Economics. Experience in data analysis, artificial intelligence, and consulting, with the ability to translate business problems into practical solutions through data pipelines, dashboards, software, and digital tools. Skilled in using AI to maximize efficiency, accelerate development, automate workflows, and validate outputs. Combines analytical thinking, technical expertise, and business acumen to support informed decision-making.</p>
+          <p className="hero-summary">I studied Statistics (Applied) at UC Davis and minored in Managerial Economics. I’m at my best when I can sit down with someone, understand the decision they’re trying to make, and build something that helps. At a trucking company, that meant looking beyond what a route paid to see what was left after fuel and other costs.</p>
+          <p className="hero-summary">That’s the part of consulting I enjoy: working out what someone needs, then building it with them. Sometimes it’s a dashboard; sometimes it’s a data pipeline or a tool that saves someone a manual check every morning. I use AI to try ideas and write code faster, and I check the results against the original records before anyone relies on them.</p>
           <div className="hero-details" aria-label="Professional background">
             <div><span>Education</span><strong>UC Davis · Statistics (Applied)</strong></div>
             <div><span>Focus</span><strong>Data, business &amp; operations</strong></div>
@@ -112,7 +113,7 @@ export default function Home() {
 
       <section id="skills" className="skills-section">
         <div className="section-shell section-block">
-          <div className="skills-heading"><div><p className="section-index">02 / Skills</p><h2>The tools behind the work.</h2></div><p>A working toolkit built across analytics, engineering, visualisation, product development, and communication.</p></div>
+          <div className="skills-heading"><div><p className="section-index">02 / Skills</p><h2>The tools behind the work.</h2></div><p>I use Excel to compare route margins, SQL to check housing records, and React to show coaches how a player’s test results change from season to season.</p></div>
           <div className="skills-grid">
             {skills.map((skill) => <article className="skill-card" key={skill.name}><div className="skill-mark">{skill.mark}</div><div><h3>{skill.name}</h3><p>{skill.detail}</p></div></article>)}
           </div>
@@ -149,7 +150,7 @@ export default function Home() {
             </div>
             <div className="experience-aside">
               <div className="personal-note-card"><p className="capability-label">How I work</p><p>I like to start with the decision someone has to make. A pizza truck owner can ask which item sells the most and which brings in the most revenue. Those sound like the same question until you put the two rankings side by side.</p></div>
-              <div className="personal-note-card"><p className="capability-label">Current direction</p><p>EstateFlow now brings together my statistical training and practical interest in business systems: a tested data pipeline, Power BI report, public web dashboard and documented forecast experiment. I want to keep building work that combines careful analysis with a clear reason for someone to use it.</p></div>
+              <div className="personal-note-card"><p className="capability-label">Current direction</p><p>I’d like to work in business and technology consulting, close enough to the people using a tool to hear what it gets right and what still takes too much effort. I especially enjoy questions about costs, margins, and how a business runs day to day.</p></div>
             </div>
           </div>
         </div>
