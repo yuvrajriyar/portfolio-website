@@ -6,14 +6,13 @@ import { CaseStudyHeader, CaseStudyHero, ExternalArrow } from "../case-study-com
 const site = "https://prism-75v.pages.dev";
 export const metadata: Metadata = {
   title: "PRISM | Yuvraj Riyar",
-  description: "Building PRISM: a founder-led technology service for local businesses, with a public React website and an interactive discovery tool. Current progress and the first pilot ahead.",
+  description: "Three custom tools for fleet dispatch, farm profitability and food truck sales, built directly with local owners and operators.",
 };
 
 const contributions = [
-  ["The offer", "A service built around understanding an existing workflow, choosing one useful improvement and developing it with the people who will use it."],
-  ["The product", "A React and TypeScript website with a five-step discovery experience, conditional questions, editable review and downloadable briefs."],
-  ["The identity", "A prism-led brand, porcelain and graphite palette, restrained blue accents, selective glass optics and custom WebGL graphics."],
-  ["The delivery", "Version-controlled source, a production build, discovery-logic tests and DOM interaction checks. Browser and cross-device verification remain part of the next refinement."],
+  ["Fleet dispatch", "A Python, Streamlit and SQLite dashboard brings ETAs and truck availability into one view so dispatchers can prioritize return loads across 20 trucks."],
+  ["Farm profitability", "A pomegranate farm dashboard tracks sales, costs and net profit. Comparing revenue with targets helps the owner identify gaps and focus marketing."],
+  ["Food truck sales", "Automated sales and purchase tracking shows a pizza truck operator which items sell the most units and which contribute the most revenue."],
 ];
 
 export default function PrismPage() {
@@ -21,29 +20,29 @@ export default function PrismPage() {
     <main className="subpage estate-case-study project-case-study prism-case-study">
       <CaseStudyHeader />
       <CaseStudyHero
-        status="Founding stage · Public site available"
+        status="Independent technology consulting"
         eyebrow="PRISM / Modern Professional Services"
         title="PRISM"
         website={site}
-        deck="My next step is working directly with business owners: understanding the details of their operation and building technology around the people in it."
+        deck="I run PRISM, an independent technology consulting practice for local businesses. I reach out to owners, work directly with the people doing the job, and use AI-assisted prototyping to build software around their requirements."
         facts={[
-          { label: "Role", value: "Founder · Product and development" },
+          { label: "Role", value: "Founder · Independent Technology Consultant" },
           { label: "Started", value: "October 2026" },
           { label: "Audience", value: "Local and family-owned businesses" },
-          { label: "Stack", value: "React · TypeScript · Vite · WebGL" },
+          { label: "Website stack", value: "React · TypeScript · Vite · WebGL" },
         ]}
       ><figure className="prism-product-shot"><Image src="/images/prism-home.jpg" alt="PRISM public homepage with its geometric logo, glass navigation and business-focused introduction" width={1348} height={926} sizes="(max-width: 900px) 100vw, 85vw" /><figcaption>The current public website: PRISM’s own identity, offer and founder-led approach.</figcaption></figure></CaseStudyHero>
 
       <section id="project-story" className="estate-overview">
         <div className="section-shell estate-overview-grid">
           <div><p className="section-index">01 / Why I’m building it</p><h2>The work starts with a conversation.</h2></div>
-          <div className="estate-narrative"><p>Working inside a family transportation business showed me how much of an operation can depend on scattered records, manual updates and someone remembering to follow up. A well-chosen tool can help, but only if you understand the working day first.</p><p>PRISM is how I’m taking that interest further. I want to work with local owners who know their business well but don’t have an internal technology team. The starting point is their workflow, constraints and priorities. The solution might be an integration, internal application, automation, data system or a better customer experience.</p><p>The relationship matters to me as much as the implementation. I want people to feel comfortable asking questions, giving feedback and knowing who is responsible for the work.</p></div>
+          <div className="estate-narrative"><p>Working inside a family transportation business showed me how much of an operation can depend on scattered records, manual updates and someone remembering to follow up. A well-chosen tool can help, but only if you understand the working day first.</p><p>I work directly with owners and operators to define what their software needs to do. For a dispatcher, that means seeing the next available truck. For a farm owner, it means knowing how far sales are from target.</p><p>The relationship matters to me as much as the implementation. I want people to feel comfortable asking questions, giving feedback and knowing who is responsible for the work.</p></div>
           <aside className="estate-principle"><span>Working principle</span><p>Start with one improvement worth making. Use AI when it helps and conventional software when it is the better choice.</p></aside>
         </div>
       </section>
 
       <section className="section-shell estate-section">
-        <div className="estate-section-heading"><p className="section-index">02 / Built so far</p><h2>A working foundation, not just an idea.</h2></div>
+        <div className="estate-section-heading"><p className="section-index">02 / Built so far</p><h2>Three products built with clients.</h2></div>
         <div className="project-contribution-grid">{contributions.map(([title, detail], index) => <article key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{detail}</p></article>)}</div>
       </section>
 
@@ -71,8 +70,8 @@ export default function PrismPage() {
       </section>
 
       <section className="estate-limitations"><div className="section-shell estate-limitations-grid">
-        <div><p className="section-index">05 / Current progress</p><h2>The first real engagement is next.</h2></div>
-        <div><p>The public site, visual identity and discovery experience are built. Enquiries currently go through my LinkedIn profile. The first family-business pilot is in planning, with discovery and a focused scope still to agree.</p><p>My dispatch application, ProTech and EstateFlow are prior work that informs PRISM. Their results are not outcomes from PRISM engagements. I’ll add a measured case study once the new pilot has been delivered.</p><p>The next priorities are browser and mobile verification, the pilot itself, and a clear handover and support process. AI-backed consultation, client portals and payments are possible later additions, rather than features currently connected.</p></div>
+        <div><p className="section-index">05 / Current progress</p><h2>From discovery to delivery.</h2></div>
+        <div><p>The three client tools are separate from PRISM’s public discovery website. The Blueprint helps owners describe a new project before we discuss its scope directly.</p><p><Link href="/projects/dispatch-command-centre">Read the fleet dispatch case study →</Link></p></div>
       </div></section>
 
       <section className="estate-footer-cta section-shell">
