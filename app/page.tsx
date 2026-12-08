@@ -28,7 +28,7 @@ const skillGroups = [
   { label: "Finding the answer", items: "I use regression, forecasting, time series, statistical testing, machine learning, and visual analysis to move from a broad question to a conclusion that can be explained and challenged." },
   { label: "Building the system", items: "EstateFlow puts these skills into practice: Python ingestion, layered PostgreSQL models, reusable analytical marts, reconciliation and fail-fast quality checks, supported by integration tests in CI." },
   { label: "Making it usable", items: "I build dashboards and applications with Power BI, DAX, Power Query, Streamlit, React and Supabase. Requirements gathering, KPI definitions and clear communication help turn the underlying analysis into something useful to its audience." },
-  { label: "AI in the workflow", items: "I use generative AI to accelerate research, coding, documentation, and repetitive work, then validate the logic and final output myself." },
+  { label: "AI in the workflow", items: "I use generative AI to prototype and review code. On EstateFlow, I checked the results by reconciling row counts at each stage and independently recalculating the housing metrics." },
 ];
 
 function ArrowUpRight() {
@@ -55,8 +55,7 @@ export default function Home() {
           <div className="availability"><span className="pulse" />California · Open to opportunities</div>
           <p className="kicker">Introduction</p>
           <h1>I&apos;m Yuvraj Riyar.</h1>
-          <p className="hero-reflection">Long before I studied statistics, I was already the person comparing every option, questioning assumptions, and researching a decision until it made sense.</p>
-          <p className="hero-summary">I&apos;m a recent UC Davis graduate with a B.S. in Statistics (Applied) and a minor in Managerial Economics. I combine analytics, technology and business problem-solving: understanding what people need, analysing financial and operational data, and building pipelines, dashboards and automated tools that fit the way they work.</p>
+          <p className="hero-summary">UC Davis graduate with a B.S. in Statistics (Applied) and a minor in Managerial Economics. Experience in data analysis, artificial intelligence, and consulting, with the ability to translate business problems into practical solutions through data pipelines, dashboards, software, and digital tools. Skilled in using AI to maximize efficiency, accelerate development, automate workflows, and validate outputs. Combines analytical thinking, technical expertise, and business acumen to support informed decision-making.</p>
           <div className="hero-details" aria-label="Professional background">
             <div><span>Education</span><strong>UC Davis · Statistics (Applied)</strong></div>
             <div><span>Focus</span><strong>Data, business &amp; operations</strong></div>
@@ -81,16 +80,16 @@ export default function Home() {
         <div className="section-heading">
           <p className="section-index">01 / Portfolio</p>
           <h2>Projects shaped by real questions.</h2>
-          <p>Each began with something worth understanding properly, then became a practical system, analysis, or tool someone could use.</p>
+          <p>Explore the dashboards, code, and decisions behind each project.</p>
         </div>
         <div className="featured-project-grid">
           <article className="featured-project-card estateflow-card">
             <EstateFlowVisual />
-            <div className="featured-project-copy"><p className="project-eyebrow">Featured · Housing analytics</p><h3>EstateFlow</h3><p>A shipped housing-market platform with 462,000+ matched records, five-view web and Power BI dashboards, a validated data pipeline and a separate forecast experiment.</p><Link href="/projects/estateflow">View case study <ArrowUpRight /></Link></div>
+            <div className="featured-project-copy"><p className="project-eyebrow">Featured · Housing analytics</p><h3>EstateFlow</h3><p>I matched 462,410 monthly home-value and rent records across 8,424 ZIP codes. The dashboard lets you compare a local market with its metro, state, and national trends.</p><Link href="/projects/estateflow">View case study <ArrowUpRight /></Link></div>
           </article>
           <article className="featured-project-card">
             <ProTechVisual />
-            <div className="featured-project-copy"><p className="project-eyebrow">UC Davis Football</p><h3>ProTech</h3><p>An athlete-performance platform created with Aggie Sports Analytics for football staff.</p><Link href="/projects/protech">View case study <ArrowUpRight /></Link></div>
+            <div className="featured-project-copy"><p className="project-eyebrow">UC Davis Football</p><h3>ProTech</h3><p>Our six-person team built player profiles for UC Davis Football. I built the radar charts coaches use to compare strength and force plate results, with checks for missing tests.</p><Link href="/projects/protech">View case study <ArrowUpRight /></Link></div>
           </article>
           <article className="featured-project-card">
             <PrismVisual />
@@ -140,7 +139,7 @@ export default function Home() {
               </article>
               <article>
                 <p className="timeline-date">Sep 2025 · Jun 2026</p><h3>Aggie Sports Analytics</h3><p className="timeline-role">Data Analyst · Davis, California</p>
-                <div className="experience-story"><p>ProTech was my first chance to help take an analytical product from an open-ended stakeholder problem to something used inside a real programme. Within a six-person team working with UC Davis Football, I coordinated assigned tasks and feedback while contributing to the platform&apos;s delivery.</p><p>My contribution crossed product and technical work: React interface and chart improvements, Supabase uploads and storage workflows, multi-year record checks, athlete profiles, image preparation, and missing-data reviews. I also worked with coaching staff to resolve inconsistent uploads and explain formatting requirements in plain language. Presenting the platform at the ASA case competition reinforced an important lesson for me: the work is only complete when the person making the decision can understand and use it.</p></div>
+                <div className="experience-story"><p>In a six-person Aggie Sports Analytics team, I met with UC Davis Football coaches and strength staff to learn what they wanted to compare across players and seasons. We used their feedback in our weekly meetings to refine the dashboard.</p><p>I presented our work to industry judges at the ASA Case Competition. Club workshops and events, including UCB SAGB, also gave me a chance to exchange ideas with other sports analysts.</p></div>
                 <div className="experience-evidence"><span><strong>6</strong> cross-functional contributors</span><span><strong>Multi-year</strong> athlete records</span><span><strong>Delivered</strong> to football staff</span></div>
               </article>
               <article>
@@ -149,7 +148,7 @@ export default function Home() {
               </article>
             </div>
             <div className="experience-aside">
-              <div className="personal-note-card"><p className="capability-label">How I work</p><p>I get close to how a business or system actually operates before deciding what to build. The numbers matter, but so do the people using them, the judgement behind the decision, and whether the answer holds up in practice.</p></div>
+              <div className="personal-note-card"><p className="capability-label">How I work</p><p>I like to start with the decision someone has to make. A pizza truck owner can ask which item sells the most and which brings in the most revenue. Those sound like the same question until you put the two rankings side by side.</p></div>
               <div className="personal-note-card"><p className="capability-label">Current direction</p><p>EstateFlow now brings together my statistical training and practical interest in business systems: a tested data pipeline, Power BI report, public web dashboard and documented forecast experiment. I want to keep building work that combines careful analysis with a clear reason for someone to use it.</p></div>
             </div>
           </div>
