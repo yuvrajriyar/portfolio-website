@@ -12,7 +12,7 @@ export default function DispatchPage() {
     <main className="subpage estate-case-study project-case-study dispatch-case-study">
       <CaseStudyHeader />
       <CaseStudyHero
-        status="Private operational system · Internship project"
+        status="Private operational system · PRISM consulting"
         eyebrow="Operations analytics · Soaring Eagle Roadlines"
         title="Dispatch Command Centre"
         deck="A practical fleet-visibility tool that converts twice-daily dispatch updates into clearer priorities for active loads, empty dates, and backhaul searches."
@@ -66,7 +66,7 @@ export default function DispatchPage() {
 
       <section className="section-shell estate-section">
         <div className="estate-section-heading"><p className="section-index">05 / Financial context</p><h2>Operational priorities need a financial view.</h2></div>
-        <div className="estate-narrative"><p>Alongside dispatch planning, I analysed revenue, gross profit, fuel and transportation expenses in Excel to support load, truck and route profitability reviews. Reconciliation and discrepancy investigation kept those reports grounded in current freight records.</p><p>The work included broker follow-ups and communicating findings across the operation. Building the tool was one part of the internship; validating its inputs and connecting them to daily decisions made it useful.</p></div>
+        <div className="estate-narrative"><p>Alongside dispatch planning, I analysed revenue, gross profit, fuel and transportation expenses in Excel to support load, truck and route profitability reviews. Reconciliation and discrepancy investigation kept those reports grounded in current freight records.</p><p>The work included broker follow-ups and communicating findings across the operation. The dispatch application is featured under PRISM; the financial reporting described here was part of my internship.</p></div>
       </section>
 
       <section className="estate-limitations">
