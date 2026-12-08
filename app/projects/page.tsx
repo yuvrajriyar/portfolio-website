@@ -5,7 +5,7 @@ const projects = [
   {
     eyebrow: "Housing analytics · End-to-end pipeline",
     title: "EstateFlow",
-    description: "A shipped housing-market analytics platform covering 462,000+ matched ZIP-month records. Explore five web and Power BI views, geographic comparisons, validated SQL metrics and a separately labelled forecast experiment.",
+    description: "I matched Zillow rents and home values by ZIP code and month: 462,410 records across 8,424 ZIP codes. Explore the market dashboard, its data checks, and a separate forecast experiment.",
     stack: ["Python", "PostgreSQL", "SQL", "Power BI", "DAX", "Next.js", "CI"],
     href: "https://github.com/yuvrajriyar/EstateFlow",
     detailsHref: "/projects/estateflow",
@@ -14,7 +14,7 @@ const projects = [
   {
     eyebrow: "Athlete performance",
     title: "ProTech",
-    description: "A full-stack athlete performance platform built with Aggie Sports Analytics for UC Davis Football staff. My work covered project coordination, data visualisation, Supabase workflows, validation, and front-end features.",
+    description: "Our team built a platform for UC Davis Football staff to compare players across seasons. I developed React and Chart.js visualizations and validated multi-year testing records in Supabase.",
     stack: ["React", "Supabase", "Recharts", "Data validation"],
     href: "https://github.com/AggieSportsAnalytics/ProTech",
     detailsHref: "/projects/protech",
@@ -69,7 +69,7 @@ export default function ProjectsPage() {
       <section className="subpage-intro section-shell">
         <p className="section-index">Portfolio</p>
         <h1>A closer look at what I&apos;ve built.</h1>
-        <p>Each project here reflects a different part of how I work: understanding the real problem, organising the data, building the solution, and making the result useful to someone else.</p>
+        <p>Start with EstateFlow to explore a local housing market, or ProTech to see how our team turned athlete testing records into comparisons coaches could use.</p>
       </section>
       <section className="project-gallery section-shell">
         {projects.map((project, index) => (
