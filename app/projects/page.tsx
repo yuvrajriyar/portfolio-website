@@ -23,10 +23,10 @@ const projects = [
   {
     eyebrow: "Founder-led venture · October 2026",
     title: "PRISM",
-    description: "A founding-stage technology service for local and family-owned businesses. I’ve built the public site, visual identity and five-step discovery tool, with branching questions, reference images and downloadable briefs. The first client pilot is in planning.",
+    description: "The work spans dispatch planning for a 20-truck fleet, sales targets and net profit for a pomegranate farm, and automated sales and purchase tracking for a pizza truck.",
     stack: ["React", "TypeScript", "Vite", "WebGL", "Product design", "Discovery"],
     detailsHref: "/projects/prism",
-    status: "Founding stage · Public site available",
+    status: "Independent technology consulting",
     visual: <PrismVisual />,
   },
   {
