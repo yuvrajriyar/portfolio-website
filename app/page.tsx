@@ -9,7 +9,6 @@ const skills = [
   { mark: "R", name: "R", detail: "Statistics & modelling" },
   { mark: "BI", name: "Power BI", detail: "Business intelligence" },
   { mark: "XL", name: "Excel", detail: "Financial analysis" },
-  { mark: "Ay", name: "Alteryx", detail: "Data workflows" },
   { mark: "Rx", name: "React", detail: "Analytical products" },
   { mark: "DB", name: "PostgreSQL", detail: "Relational data" },
   { mark: "Tb", name: "Tableau", detail: "Data visualisation" },
@@ -29,7 +28,7 @@ const skillGroups = [
   { label: "Finding the answer", items: "I use regression, forecasting, time series, statistical testing, machine learning, and visual analysis to move from a broad question to a conclusion that can be explained and challenged." },
   { label: "Building the system", items: "EstateFlow puts these skills into practice: Python ingestion, layered PostgreSQL models, reusable analytical marts, reconciliation and fail-fast quality checks, supported by integration tests in CI." },
   { label: "Making it usable", items: "I build dashboards and applications with Power BI, DAX, Power Query, Streamlit, React and Supabase. Requirements gathering, KPI definitions and clear communication help turn the underlying analysis into something useful to its audience." },
-  { label: "AI in the workflow", items: "I use Claude, ChatGPT, Codex, and Cursor to accelerate research, coding, documentation, and repetitive work, then validate the logic and final output myself." },
+  { label: "AI in the workflow", items: "I use generative AI to accelerate research, coding, documentation, and repetitive work, then validate the logic and final output myself." },
 ];
 
 function ArrowUpRight() {
@@ -95,7 +94,7 @@ export default function Home() {
           </article>
           <article className="featured-project-card">
             <PrismVisual />
-            <div className="featured-project-copy"><p className="project-eyebrow">Founder-led venture · In development</p><h3>PRISM</h3><p>I’m building a technology service for local businesses, starting with the way people actually work. The public site and interactive discovery tool are built; the first pilot is next.</p><Link href="/projects/prism">Explore the progress <ArrowUpRight /></Link></div>
+            <div className="featured-project-copy"><p className="project-eyebrow">Independent technology consulting</p><h3>PRISM</h3><p>Three client products, each built around a different decision: which truck needs a return load, where a farm is missing sales targets, and which menu items bring in the most revenue.</p><Link href="/projects/prism">Explore the client work <ArrowUpRight /></Link></div>
           </article>
           <article className="featured-project-card">
             <DispatchVisual />
@@ -130,13 +129,13 @@ export default function Home() {
           <div className="experience-grid">
             <div className="timeline">
               <article>
-                <p className="timeline-date">Oct 2026 · Present</p><h3>PRISM</h3><p className="timeline-role">Founder · Founding-stage venture</p>
-                <div className="experience-story"><p>I’m taking the practical side of my work further with PRISM, a founder-led technology service for local and family-owned businesses. I want to understand the operation, work directly with the owner and build one improvement worth making.</p><p>So far, I’ve built the public website, brand and an interactive discovery tool that turns a broad idea into an editable brief. The first family-business pilot is still being scoped. My earlier dispatch, sports and housing projects provide the foundation, while PRISM’s own client outcomes are still ahead.</p></div>
-                <Link className="card-link" href="/projects/prism">See what I’m building →</Link>
+                <p className="timeline-date">Oct 2026 · Present</p><h3>PRISM</h3><p className="timeline-role">Founder &amp; Independent Technology Consultant</p>
+                <div className="experience-story"><p>I run PRISM, an independent technology consulting practice for local businesses. I reach out to owners, work directly with the people doing the job, and use AI-assisted prototyping to build software around their requirements.</p><p>The work spans dispatch planning for a 20-truck fleet, sales targets and net profit for a pomegranate farm, and automated sales and purchase tracking for a pizza truck.</p></div>
+                <Link className="card-link" href="/projects/prism">Explore PRISM →</Link>
               </article>
               <article>
-                <p className="timeline-date">Jul 2026 · Oct 2026</p><h3>Soaring Eagle Roadlines</h3><p className="timeline-role">Operations &amp; Financial Analyst Intern · Fresno, California</p>
-                <div className="experience-story"><p>Working inside a family transportation business made analytics very concrete. A late follow-up could leave a truck idle, an incomplete record could distort a margin, and a useful answer needed to fit the pace of the operation.</p><p>Using an AI-assisted development workflow, I built a Python and Streamlit dispatch application that brought ETAs, empty dates, and backhaul priorities for roughly 20 trucks into one view. In my own use, it reduced routine tracking time by an estimated 50%. I translated operational needs into ETA tracking, availability and priority flags, then verified the outputs against manually calculated dates and priorities. I also analysed revenue, gross profit, fuel, and transportation costs in Excel and supported reconciliation, discrepancy investigation, and follow-ups.</p></div>
+                <p className="timeline-date">Jul 2026 · Oct 2026</p><h3>Soaring Eagle Roadlines</h3><p className="timeline-role">Data &amp; Financial Analyst Intern · Fresno, California</p>
+                <div className="experience-story"><p>Working inside a family transportation business made analytics very concrete. A late follow-up could leave a truck idle, an incomplete record could distort a margin, and a useful answer needed to fit the pace of the operation.</p><p>At Soaring Eagle Roadlines, I compared revenue, gross profit, fuel costs and transportation expenses by route. The owner and dispatchers used my weekly Excel dashboards to decide which routes to pursue or avoid. Twice-daily freight reviews and broker follow-ups helped me reconcile the numbers behind those decisions.</p></div>
                 <div className="experience-evidence"><span><strong>≈50%</strong> less tracking time in individual use</span><span><strong>20</strong> trucks represented</span><span><strong>2× daily</strong> review rhythm</span></div>
               </article>
               <article>
