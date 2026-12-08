@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yuvraj Riyar monogram">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8e6bc"/>
+      <stop offset=".52" stop-color="#d9bb7c"/>
+      <stop offset="1" stop-color="#af8c50"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#0b0a09" stroke="url(#metal)" stroke-width="1.5"/>
+  <rect x="6" y="6" width="52" height="52" rx="8" fill="none" stroke="#d9bb7c" stroke-opacity=".4"/>
+  <path fill="url(#metal)" d="M12 15h14v1.4l-3.5 1.1L29 29l7-11.5-3.5-1.1V15H43v1.4l-3.3 1.3L30.8 32v11l4 1.1v1.4H21.9v-1.4l4-1.1V32L17 17.7l-5-1.3z"/>
+  <path fill="#0b0a09" stroke="#0b0a09" stroke-width="2.2" stroke-linejoin="round" d="M29 25h12c6.7 0 10.3 3.2 10.3 7.5 0 3.5-2.4 6-6.5 7l5.6 7.5 3.2 1.3v1.2h-8.7l-6.7-9.2h-2V47l3.4 1.2v1.3H29v-1.3l3-1.2V27.7l-3-1.3z"/>
+  <path fill="#f5eddd" d="M29 25h12c6.7 0 10.3 3.2 10.3 7.5 0 3.5-2.4 6-6.5 7l5.6 7.5 3.2 1.3v1.2h-8.7l-6.7-9.2h-2V47l3.4 1.2v1.3H29v-1.3l3-1.2V27.7l-3-1.3zm7.2 2.3v10.8H40c4 0 6.4-2 6.4-5.5 0-3.5-2.4-5.3-6.4-5.3z" fill-rule="evenodd"/>
+</svg>

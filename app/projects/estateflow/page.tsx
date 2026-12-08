@@ -86,7 +86,7 @@ export default function EstateFlowPage() {
   return (
     <main className="subpage estate-case-study">
       <header className="subpage-header section-shell">
-        <Link className="classic-mark" href="/" aria-label="Return home"><span>Y</span><span>R</span></Link>
+        <Link className="classic-mark" href="/" aria-label="Return home"><img src="/yr-badge.svg" width={64} height={64} alt="" aria-hidden="true" /></Link>
         <nav><Link href="/">Home</Link><Link href="/projects">Projects</Link><Link href="/references">References</Link></nav>
         <a className="header-contact" href="mailto:ysriyar30@gmail.com">Contact</a>
       </header>

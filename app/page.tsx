@@ -38,7 +38,7 @@ export default function Home() {
   return (
     <main className="portfolio-home">
       <header className="site-header">
-        <a className="classic-mark" href="#top" aria-label="Return to the top"><span>Y</span><span>R</span></a>
+        <a className="classic-mark" href="#top" aria-label="Return to the top"><img src="/yr-badge.svg" width={64} height={64} alt="" aria-hidden="true" /></a>
         <nav aria-label="Primary navigation">
           <Link href="/projects">Projects</Link>
           <a href="#experience">Experience</a>
