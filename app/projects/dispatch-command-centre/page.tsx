@@ -1,4 +1,6 @@
+import { DispatchSample } from "../workflow-demo";
 import type { Metadata } from "next";
+import { WorkNote } from "../work-notes";
 import { DispatchVisual } from "../../project-visuals";
 import { CaseStudyFooter, CaseStudyHeader, CaseStudyHero } from "../case-study-components";
 
@@ -33,6 +35,11 @@ export default function DispatchPage() {
           <aside className="estate-principle"><span>Operational principle</span><p>The best internal tool removes friction from a decision the team already makes every day.</p></aside>
         </div>
       </section>
+
+      <WorkNote id="sample-dispatch" label="Interactive sample" title="Which truck would you cover first?">
+        <p>Choose a truck to see the next action. These examples use fictional records; the operational dashboard stays private.</p>
+        <DispatchSample />
+      </WorkNote>
 
       <section className="section-shell estate-section">
         <div className="estate-section-heading"><p className="section-index">02 / Workflow</p><h2>One active load per truck, updated twice a day.</h2></div>

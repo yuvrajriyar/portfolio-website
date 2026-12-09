@@ -68,6 +68,12 @@ export default function Home() {
         </aside>
       </section>
 
+      <section className="section-shell proof-strip" aria-label="Selected results">
+        <Link href="/projects/estateflow"><strong>462,410</strong><span>Matched Zillow records</span><small>Explore EstateFlow <ArrowUpRight /></small></Link>
+        <Link href="#freight-finance"><strong>Route margins</strong><span>Weekly Excel reviews guided which freight lanes to pursue.</span><small>See the experience <ArrowUpRight /></small></Link>
+        <Link href="/projects/protech"><strong>UC Davis Football</strong><span>Athlete comparisons built with a six-person team.</span><small>Explore ProTech <ArrowUpRight /></small></Link>
+      </section>
+
       <section id="work" className="section-shell section-block home-projects">
         <div className="section-heading">
           <p className="section-index">01 / Portfolio</p>
@@ -100,6 +106,7 @@ export default function Home() {
             <div className="featured-project-copy"><p className="project-eyebrow">Housing economics</p><h3>King County Housing Analysis</h3><p>A regression study of roughly 15,000 home sales, examining the property characteristics that explain differences in sale prices.</p><Link href="/projects/king-county-housing">View case study <ArrowUpRight /></Link></div>
           </article>
         </div>
+        <div className="work-end-links"><Link href="/projects" className="secondary-button">Browse all projects <ArrowUpRight /></Link><Link href="/projects/loan-review" className="card-link">Try the loan review walkthrough <ArrowUpRight /></Link></div>
       </section>
 
       <section id="skills" className="skills-section">
@@ -124,7 +131,7 @@ export default function Home() {
                 <div className="experience-story"><p>I run PRISM, an independent technology consulting practice for local businesses. I reach out to owners, work directly with the people doing the job, and use AI-assisted prototyping to build software around their requirements.</p><p>The work spans dispatch planning for a 20-truck fleet, sales targets and net profit for a pomegranate farm, and automated sales and purchase tracking for a pizza truck.</p></div>
                 <Link className="card-link" href="/projects/prism">Explore PRISM →</Link>
               </article>
-              <article>
+              <article id="freight-finance">
                 <p className="timeline-date">Jul 2026 · Oct 2026</p><h3>Soaring Eagle Roadlines</h3><p className="timeline-role">Data &amp; Financial Analyst Intern · Fresno, California</p>
                 <div className="experience-story"><p>Working inside a family transportation business made analytics very concrete. A late follow-up could leave a truck idle, an incomplete record could distort a margin, and a useful answer needed to fit the pace of the operation.</p><p>At Soaring Eagle Roadlines, I compared revenue, gross profit, fuel costs and transportation expenses by route. The owner and dispatchers used my weekly Excel dashboards to decide which routes to pursue or avoid. Twice-daily freight reviews and broker follow-ups helped me reconcile the numbers behind those decisions.</p></div>
                 <div className="experience-evidence"><span><strong>≈50%</strong> less tracking time in individual use</span><span><strong>20</strong> trucks represented</span><span><strong>2× daily</strong> review rhythm</span></div>

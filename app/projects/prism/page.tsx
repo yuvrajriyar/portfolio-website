@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { WorkNote } from "../work-notes";
 import Link from "next/link";
 import Image from "next/image";
 import { CaseStudyHeader, CaseStudyHero, ExternalArrow } from "../case-study-components";
@@ -40,6 +41,12 @@ export default function PrismPage() {
           <aside className="estate-principle"><span>Working principle</span><p>Start with one improvement worth making. Use AI when it helps and conventional software when it is the better choice.</p></aside>
         </div>
       </section>
+
+      <WorkNote label="Featured client case" title="From scattered updates to one dispatch queue.">
+        <div className="work-compare"><article><h3>Before</h3><p>Check delivery dates, estimate when trucks will be empty, and track broker follow-ups across separate records.</p></article><article><h3>After</h3><p>Review truck availability, delivery ETAs and return-load urgency in one dashboard during morning and afternoon reviews.</p></article></div>
+        <p>I put truck availability and return-load priority together because that is the decision dispatchers need to make first. In my own use, daily tracking took roughly half as long.</p>
+        <Link className="primary-button" href="/projects/dispatch-command-centre#sample-dispatch">Try the sample dispatch queue</Link>
+      </WorkNote>
 
       <section className="section-shell estate-section">
         <div className="estate-section-heading"><p className="section-index">02 / Built so far</p><h2>Three products built with clients.</h2></div>

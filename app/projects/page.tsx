@@ -88,6 +88,10 @@ export default function ProjectsPage() {
           </article>
         ))}
       </section>
+      <section className="section-shell work-note" aria-label="Interactive project walkthrough">
+        <div><p className="section-index">Interactive walkthrough</p><h2>Loan review</h2></div>
+        <div className="work-note-copy"><p>Explore a fictional exception queue and decide which records need follow-up or reconciliation.</p><Link className="primary-button" href="/projects/loan-review">Try the loan review walkthrough</Link></div>
+      </section>
       <footer className="subpage-footer section-shell"><span>© 2026 Yuvraj Riyar</span><Link href="/">Return home</Link></footer>
     </main>
   );

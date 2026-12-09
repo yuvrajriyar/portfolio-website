@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { WorkNote } from "../work-notes";
 import ProTechCarousel from "../../protech-carousel";
 import { CaseStudyFooter, CaseStudyHeader, CaseStudyHero } from "../case-study-components";
 
@@ -42,6 +43,10 @@ export default function ProTechPage() {
           <aside className="estate-principle"><span>Product principle</span><p>Make complex performance data fast enough to use inside a real coaching workflow.</p></aside>
         </div>
       </section>
+
+      <WorkNote label="A decision I made" title="A missing test is different from a low score.">
+        <p>I added checks that only display a comparison when there are matching test records. A blank ForcePlate or NordBord result could otherwise look like poor performance. Omitting the unavailable comparison kept the chart focused on what the staff had actually measured.</p>
+      </WorkNote>
 
       <section className="section-shell estate-section">
         <div className="estate-section-heading"><p className="section-index">02 / My contribution</p><h2>Coordination, data quality, and product work in one role.</h2></div>

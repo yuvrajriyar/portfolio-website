@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { WorkNote } from "../work-notes";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -137,6 +138,15 @@ export default function EstateFlowPage() {
           <aside className="estate-principle"><span>The design principle</span><p>Every reported metric should be traceable to its source and independently testable.</p></aside>
         </div>
       </section>
+
+      <WorkNote id="guided-demo" label="Guided demo" title="Did rents and home values move together?">
+        <ol><li>Start in ZIP Detail with San Francisco’s 94112, or pick a ZIP you know.</li><li>Read the year-over-year change for home values and rents, then use the observed history charts to see when the trends diverged.</li><li>Compare your ZIP with its metro, state, and the US in Geographic benchmarks.</li></ol>
+        <p>This is a fixed August 2026 Zillow snapshot, not a valuation for an individual property. Gross rent-to-value excludes costs, so it is not net yield.</p>
+        <Link className="primary-button" href="/projects/estateflow/dashboard?tour=zip">Start the ZIP walkthrough</Link>
+      </WorkNote>
+      <WorkNote label="A decision I made" title="Check the data before displaying the answer.">
+        <p>I tracked record counts through each pipeline stage and independently recalculated the housing metrics. That let me review the results of AI-assisted code against the original data and add repeatable checks to PostgreSQL integration tests.</p>
+      </WorkNote>
 
       <section className="section-shell estate-section estate-dashboard-section">
         <div className="estate-section-heading"><p className="section-index">02 / Dashboard</p><h2>From the national picture to a closer market comparison.</h2></div>
