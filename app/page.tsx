@@ -10,14 +10,8 @@ const skills = [
   { mark: "XL", name: "Excel", detail: "Financial analysis" },
   { mark: "Rx", name: "React", detail: "Analytical products" },
   { mark: "DB", name: "PostgreSQL", detail: "Relational data" },
-  { mark: "Tb", name: "Tableau", detail: "Data visualisation" },
   { mark: "Sb", name: "Supabase", detail: "Data & storage" },
   { mark: "Git", name: "Git & GitHub", detail: "Version control" },
-  { mark: "Fg", name: "Figma", detail: "Interface design" },
-  { mark: "Cv", name: "Canva", detail: "Visual communication" },
-  { mark: "Mg", name: "MongoDB", detail: "NoSQL data" },
-  { mark: "M", name: "MATLAB", detail: "Numerical computing" },
-  { mark: "PP", name: "PowerPoint", detail: "Presentation design" },
   { mark: "Dx", name: "DAX & Power Query", detail: "BI models & transformation" },
   { mark: "Dk", name: "Docker", detail: "Reproducible environments" },
 ];
@@ -51,6 +45,7 @@ export default function Home() {
         <div className="hero-copy">
           <div className="availability"><span className="pulse" />California · Open to opportunities</div>
           <h1>I&apos;m Yuvraj Riyar.</h1>
+          <p className="section-index">Data &amp; Business Analytics · Data Pipelines · Automation</p>
           <p className="hero-summary">I studied Statistics (Applied) at UC Davis and minored in Managerial Economics. I like sitting down with people, figuring out what decision they need to make, and building something that helps. At a trucking company, that meant finding which routes were profitable after fuel and other costs.</p>
           <p className="hero-summary">That’s what draws me to consulting. I build dashboards, data pipelines, and tools that take manual work off someone’s plate. I use AI to try ideas and write code faster, then check the results against the original records.</p>
           <div className="hero-actions">
@@ -59,7 +54,8 @@ export default function Home() {
           </div>
           <div className="hero-socials" aria-label="Social profiles">
             <a className="linkedin-button" href="https://www.linkedin.com/in/yuvrajriyar" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight /></a>
-            <a className="github-button" href="https://github.com/yuvrajriyar" target="_blank" rel="noreferrer">GitHub <ArrowUpRight /></a>
+            <a className="github-button" href="https://github.com/yuvrajriyar" target="_blank" rel="noreferrer">Personal GitHub <ArrowUpRight /></a>
+            <a className="github-button" href="mailto:ysriyar30@gmail.com">Email me <ArrowUpRight /></a>
           </div>
         </div>
 
@@ -83,11 +79,11 @@ export default function Home() {
         <div className="featured-project-grid">
           <article className="featured-project-card estateflow-card">
             <EstateFlowVisual />
-            <div className="featured-project-copy"><p className="project-eyebrow">Featured · Housing analytics</p><h3>EstateFlow</h3><p>I matched 462,410 monthly home-value and rent records across 8,424 ZIP codes. The dashboard lets you compare a local market with its metro, state, and national trends.</p><div className="hero-project-links"><Link href="/projects/estateflow">View case study <ArrowUpRight /></Link><Link href="/projects/estateflow/dashboard">Open dashboard <ArrowUpRight /></Link></div></div>
+            <div className="featured-project-copy"><p className="project-eyebrow">Featured · Housing analytics</p><h3>EstateFlow</h3><p>I matched 462,410 monthly home-value and rent records across 8,424 ZIP codes. The dashboard lets you compare a local market with its metro, state, and national trends.</p><div className="hero-project-links"><Link href="/projects/estateflow">View case study <ArrowUpRight /></Link><Link href="/projects/estateflow/dashboard">Try the live dashboard <ArrowUpRight /></Link><a href="https://github.com/yuvrajriyar/EstateFlow" target="_blank" rel="noreferrer">GitHub <ArrowUpRight /></a></div></div>
           </article>
           <article className="featured-project-card">
             <ProTechVisual />
-            <div className="featured-project-copy"><p className="project-eyebrow">UC Davis Football</p><h3>ProTech</h3><p>Our six-person team built player profiles for UC Davis Football. I built the radar charts coaches use to compare strength and force plate results, with checks for missing tests.</p><Link href="/projects/protech">View case study <ArrowUpRight /></Link></div>
+            <div className="featured-project-copy"><p className="project-eyebrow">UC Davis Football</p><h3>ProTech</h3><p>Our six-person team built player profiles for UC Davis Football. I built the radar charts coaches use to compare strength and force plate results, with checks for missing tests.</p><div className="hero-project-links"><Link href="/projects/protech">View case study <ArrowUpRight /></Link><a href="https://github.com/AggieSportsAnalytics/ProTech" target="_blank" rel="noreferrer">Team GitHub <ArrowUpRight /></a></div></div>
           </article>
           <article className="featured-project-card">
             <PrismVisual />
@@ -95,7 +91,7 @@ export default function Home() {
           </article>
           <article className="featured-project-card">
             <DispatchVisual />
-            <div className="featured-project-copy"><p className="project-eyebrow">Soaring Eagle Roadlines</p><h3>Dispatch Command Centre</h3><p>A practical system for load visibility, backhaul priorities, and daily fleet decisions.</p><Link href="/projects/dispatch-command-centre">View case study <ArrowUpRight /></Link></div>
+            <div className="featured-project-copy"><p className="project-eyebrow">Soaring Eagle Roadlines</p><h3>Dispatch Command Centre</h3><p>I built a dispatch dashboard for a roughly 20-truck fleet. In my own use, daily tracking took about half as long.</p><div className="hero-project-links"><Link href="/projects/dispatch-command-centre">View case study <ArrowUpRight /></Link><Link href="/projects/dispatch-command-centre#sample-dispatch">Try with sample data <ArrowUpRight /></Link></div></div>
           </article>
           <article className="featured-project-card">
             <NBAVisual />
