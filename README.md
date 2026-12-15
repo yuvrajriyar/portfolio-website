@@ -14,6 +14,17 @@ A personal portfolio for my work across data, business, financial, operational, 
 
 Every project has a dedicated page with context, methods, visuals, and links to the available implementation.
 
+## Try the projects
+
+| Project | Hands-on preview | Source |
+| --- | --- | --- |
+| EstateFlow (solo) | [Explore the public dashboard](https://yuvrajriyar.vercel.app/projects/estateflow/dashboard) | [Python and SQL pipeline](https://github.com/yuvrajriyar/EstateFlow) |
+| ProTech (six-person team) | [See my contributions and the architecture](https://yuvrajriyar.vercel.app/projects/protech) | [Aggie Sports Analytics team repository](https://github.com/AggieSportsAnalytics/ProTech) |
+| Dispatch Command Centre (solo) | [Try the fictional dispatch queue](https://yuvrajriyar.vercel.app/projects/dispatch-command-centre#sample-dispatch) | Private operational tool |
+| Loan review | [Try the fictional exception queue](https://yuvrajriyar.vercel.app/projects/loan-review) | Portfolio walkthrough inspired by the Prophecy demo |
+
+The public demos do not require an account or a connection to any live financial or client data.
+
 ## Résumé and documentation
 
 - [Current master résumé](https://yuvrajriyar.vercel.app/Yuvraj-Riyar-Resume.pdf)
