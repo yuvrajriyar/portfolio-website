@@ -3,16 +3,17 @@ import { DispatchVisual, EstateFlowVisual, HousingRegressionVisual, NBAVisual, P
 
 const projects = [
   {
-    eyebrow: "Housing analytics · End-to-end pipeline",
+    eyebrow: "Independent build · Housing analytics",
     title: "EstateFlow",
     description: "I matched Zillow rents and home values by ZIP code and month: 462,410 records across 8,424 ZIP codes. Explore the market dashboard, its data checks, and a separate forecast experiment.",
     stack: ["Python", "PostgreSQL", "SQL", "Power BI", "DAX", "Next.js", "CI"],
     href: "https://github.com/yuvrajriyar/EstateFlow",
     detailsHref: "/projects/estateflow",
+    demoHref: "/projects/estateflow/dashboard",
     visual: <EstateFlowVisual />,
   },
   {
-    eyebrow: "Athlete performance",
+    eyebrow: "Team project · Athlete performance",
     title: "ProTech",
     description: "Our team built a platform for UC Davis Football staff to compare players across seasons. I developed React and Chart.js visualizations and validated multi-year testing records in Supabase.",
     stack: ["React", "Supabase", "Recharts", "Data validation"],
@@ -35,6 +36,7 @@ const projects = [
     description: "A practical dispatch tool for tracking active loads across a 20-truck fleet, estimating empty dates, prioritising backloads, and making twice-daily planning easier.",
     stack: ["Python", "Streamlit", "SQLite", "Pandas"],
     detailsHref: "/projects/dispatch-command-centre",
+    demoHref: "/projects/dispatch-command-centre#sample-dispatch",
     visual: <DispatchVisual />,
   },
   {
@@ -82,6 +84,7 @@ export default function ProjectsPage() {
               <div className="tag-list">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
               <div className="card-actions">
                 {project.detailsHref ? <Link className="card-link" href={project.detailsHref}>View case study →</Link> : null}
+                {project.demoHref ? <Link className="card-link" href={project.demoHref}>Try the demo →</Link> : null}
                 {project.href ? <a className="card-link" href={project.href} target="_blank" rel="noreferrer">View repository ↗</a> : <span className="card-status">{project.status ?? "Private operational system"}</span>}
               </div>
             </div>
@@ -90,7 +93,7 @@ export default function ProjectsPage() {
       </section>
       <section className="section-shell work-note" aria-label="Interactive project walkthrough">
         <div><p className="section-index">Interactive walkthrough</p><h2>Loan review</h2></div>
-        <div className="work-note-copy"><p>Explore a fictional exception queue and decide which records need follow-up or reconciliation.</p><Link className="primary-button" href="/projects/loan-review">Try the loan review walkthrough</Link></div>
+        <div className="work-note-copy"><p>Explore a fictional exception queue and decide which records need follow-up or reconciliation. No sign-in or live financial data required.</p><Link className="primary-button" href="/projects/loan-review">Try the loan review walkthrough</Link></div>
       </section>
       <footer className="subpage-footer section-shell"><span>© 2026 Yuvraj Riyar</span><Link href="/">Return home</Link></footer>
     </main>
