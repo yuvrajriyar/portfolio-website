@@ -42,6 +42,25 @@ const projects = [
     visual: <PrismVisual />,
   },
   {
+    eyebrow: "Work in progress · Independent product",
+    title: "Pizza Command Centre",
+    description: "I’m building the tool I wanted for my own pizza nights. It turns a menu into dough quantities, a shopping list and a cooking timeline that adjusts as I go.",
+    stack: ["TypeScript", "JavaScript", "IndexedDB", "Product design"],
+    detailsHref: "/projects/pizza-command-centre",
+    status: "Private prototype",
+    visual: <div className="project-visual" style={{display:"grid",placeItems:"center",padding:"6%",background:"radial-gradient(ellipse at center,#37261b,#151412)"}}>
+      <svg viewBox="0 0 480 200" width="100%" role="img" aria-label="Pizza preparation timeline: chill at 6:30 pm, shape at 1:30 pm the following day and bake at 7:30 pm">
+        <text x="20" y="30" fill="#ffbd92" fontSize="13" letterSpacing="2">FRIDAY SERVICE</text>
+        <path d="M36 105 H444" stroke="#897363" strokeWidth="2" />
+        {["Cold rest","Shape","Bake"].map((name,i)=><g key={name} transform={"translate("+(80+i*160)+" 105)"} textAnchor="middle">
+          <circle r="10" fill={["#94d7e7","#9adfbc","#ff9d68"][i]}/><text y="-24" fontSize="17" fill="#ddd6c9">{name}</text>
+          <text y="46" fontSize="22" fill="#fff">{["6:30 pm","1:30 pm","7:30 pm"][i]}</text>
+          <text y="70" fontSize="14" fill="#c8bcad">{i?"Friday":"Thursday"}</text>
+        </g>)}
+      </svg>
+    </div>,
+  },
+  {
     eyebrow: "Operations analytics · Soaring Eagle Roadlines",
     title: "Dispatch Command Centre",
     description: "A practical dispatch tool for tracking active loads across a 20-truck fleet, estimating empty dates, prioritising backloads, and making twice-daily planning easier.",
