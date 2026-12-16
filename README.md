@@ -6,6 +6,8 @@ A personal portfolio for my work across data, business, financial, operational, 
 
 ## Featured work
 
+- [**ChronoRoute**](https://yuvrajriyar.vercel.app/projects/chronoroute) (work in progress) compares driving time and arrival time across 73 illustrative departures. The public slider uses a fixed scenario without live traffic.
+
 - **EstateFlow:** a shipped housing-market platform with 462,410 matched ZIP-month records, a [five-view web dashboard](https://yuvrajriyar.vercel.app/projects/estateflow/dashboard), a [downloadable Power BI report](https://github.com/yuvrajriyar/EstateFlow/releases/download/v1.0.0/EstateFlow_Dashboard.pbix), layered SQL quality controls, an exploratory forecast and a [21-page handbook](https://yuvrajriyar.vercel.app/EstateFlow-Handbook.pdf).
 - **ProTech:** an athlete-performance platform built with Aggie Sports Analytics for UC Davis Football, including team and case-competition imagery.
 - **PRISM:** The work spans dispatch planning for a 20-truck fleet, sales targets and net profit for a pomegranate farm, and automated sales and purchase tracking for a pizza truck. [Client work](https://yuvrajriyar.vercel.app/projects/prism).

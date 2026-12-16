@@ -1,3 +1,4 @@
+import DeparturePreview from "../departure-preview";
 import Link from "next/link";
 import { DispatchVisual, EstateFlowVisual, HousingRegressionVisual, NBAVisual, PrismVisual, ProTechVisual } from "../project-visuals";
 
@@ -11,6 +12,16 @@ const projects = [
     detailsHref: "/projects/estateflow",
     demoHref: "/projects/estateflow/dashboard",
     visual: <EstateFlowVisual />,
+  },
+  {
+    eyebrow: "Work in progress · Travel optimisation",
+    title: "ChronoRoute",
+    description: "On my drives from Fresno to Tustin, I wondered how much time behind the wheel I could save by leaving later. I built a planner that weighs a shorter drive against an earlier arrival. Try it with illustrative times.",
+    stack: ["JavaScript", "Multi-objective optimisation", "Backtesting"],
+    detailsHref: "/projects/chronoroute",
+    demoHref: "/projects/chronoroute#example",
+    status: "Prototype · Illustrative data",
+    visual: <DeparturePreview />,
   },
   {
     eyebrow: "Team project · Athlete performance",

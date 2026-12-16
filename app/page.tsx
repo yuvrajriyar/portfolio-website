@@ -1,3 +1,4 @@
+import DeparturePreview from "./departure-preview";
 import Link from "next/link";
 import ContactForm from "./contact-form";
 import { DispatchVisual, EstateFlowVisual, HousingRegressionVisual, NBAVisual, PrismVisual, ProTechVisual } from "./project-visuals";
@@ -80,6 +81,10 @@ export default function Home() {
           <article className="featured-project-card estateflow-card">
             <EstateFlowVisual />
             <div className="featured-project-copy"><p className="project-eyebrow">Featured · Housing analytics</p><h3>EstateFlow</h3><p>I matched 462,410 monthly home-value and rent records across 8,424 ZIP codes. The dashboard lets you compare a local market with its metro, state, and national trends.</p><div className="hero-project-links"><Link href="/projects/estateflow">View case study <ArrowUpRight /></Link><Link href="/projects/estateflow/dashboard">Try the live dashboard <ArrowUpRight /></Link><a href="https://github.com/yuvrajriyar/EstateFlow" target="_blank" rel="noreferrer">GitHub <ArrowUpRight /></a></div></div>
+          </article>
+          <article className="featured-project-card">
+            <DeparturePreview />
+            <div className="featured-project-copy"><p className="project-eyebrow">Work in progress · Travel optimisation</p><h3>ChronoRoute</h3><p>On my drives from Fresno to Tustin, I wondered how much time behind the wheel I could save by leaving later. I built a planner that weighs a shorter drive against an earlier arrival. Try it with illustrative times.</p><Link href="/projects/chronoroute">Try the departure comparison <ArrowUpRight /></Link></div>
           </article>
           <article className="featured-project-card">
             <ProTechVisual />
