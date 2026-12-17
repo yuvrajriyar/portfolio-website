@@ -1,22 +1,19 @@
-# Yuvraj Riyar — Portfolio
+# Yuvraj Riyar | Portfolio
 
-**Live site:** [yuvrajriyar.vercel.app](https://yuvrajriyar.vercel.app)
+[Visit the portfolio](https://yuvrajriyar.vercel.app) · [Résumé](https://yuvrajriyar.vercel.app/Yuvraj-Riyar-Resume.pdf) · [Local setup](#run-locally)
 
-A personal portfolio for my work across data, business, financial, operational, and sports analytics. It brings together project case studies, experience, technical capabilities, my résumé, references, and the parts of life that keep me curious outside work.
+This Next.js site brings my analytics, consulting and product work together. Start with EstateFlow for a working dashboard or try a prototype below.
 
-## Featured work
+## Product prototypes
 
-- [**ChronoRoute**](https://yuvrajriyar.vercel.app/projects/chronoroute) (work in progress) compares driving time and arrival time across 73 illustrative departures. The public slider uses a fixed scenario without live traffic.
+| Work in progress | Interactive example | Technical notes |
+|---|---|---|
+| ChronoRoute | [Compare departure times](https://yuvrajriyar.vercel.app/projects/chronoroute) using illustrative travel estimates | [Showcase](https://github.com/yuvrajriyar/ChronoRoute-Showcase) |
+| Pizza Command Centre | [Move a dough rest](https://yuvrajriyar.vercel.app/projects/pizza-command-centre) and see when shaping starts | [Showcase](https://github.com/yuvrajriyar/Pizza-Command-Centre-Showcase) |
 
-- **EstateFlow:** a shipped housing-market platform with 462,410 matched ZIP-month records, a [five-view web dashboard](https://yuvrajriyar.vercel.app/projects/estateflow/dashboard), a [downloadable Power BI report](https://github.com/yuvrajriyar/EstateFlow/releases/download/v1.0.0/EstateFlow_Dashboard.pbix), layered SQL quality controls, an exploratory forecast and a [21-page handbook](https://yuvrajriyar.vercel.app/EstateFlow-Handbook.pdf).
-- **ProTech:** an athlete-performance platform built with Aggie Sports Analytics for UC Davis Football, including team and case-competition imagery.
-- **PRISM:** The work spans dispatch planning for a 20-truck fleet, sales targets and net profit for a pomegranate farm, and automated sales and purchase tracking for a pizza truck. [Client work](https://yuvrajriyar.vercel.app/projects/prism).
-- **Dispatch Command Centre:** an internal Python application featured under PRISM to support load visibility and daily fleet planning.
-- **NBA Injury Risk Analysis** and **King County Housing Market Analysis:** statistical modelling case studies.
+## Analytics and consulting
 
-Every project has a dedicated page with context, methods, visuals, and links to the available implementation.
-
-## Try the projects
+[PRISM](https://prism-75v.pages.dev) covers my consulting work with local businesses. The dispatch example below uses fictional data.
 
 | Project | Hands-on preview | Source |
 | --- | --- | --- |
